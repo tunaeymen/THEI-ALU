@@ -1,4 +1,4 @@
-I named this after a Goddess.
+I named this after someone i admire ❤️
 
 # 8Bit ALU in Python
 
