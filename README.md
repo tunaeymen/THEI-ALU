@@ -1,5 +1,3 @@
-I named this after someone i admire ❤️
-
 # 8Bit ALU in Python
 
 A simple 8-bit ALU (Arithmetic Logic Unit) emulator written in Python.
