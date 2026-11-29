@@ -15,10 +15,10 @@ class ALU8Bit:
         self.V = 0
 
         if opcode == 0:
-            resultx = a + b
-            result = resultx & 255
+            raw_result = a + b
+            result = raw_result & 255
 
-            if resultx > 255:
+            if raw_result > 255:
                 self.C = 1
 
             if ((a ^ result) & (b ^ result) & 128):
@@ -26,7 +26,7 @@ class ALU8Bit:
 
         elif opcode == 1:
             sonuc = a - b
-            result = resultx & 255
+            result = raw_result & 255
 
             if a < b:
                 self.C = 1
@@ -48,9 +48,9 @@ class ALU8Bit:
 
         elif opcode == 6:
             sonuc = a << 1
-            result = resultx & 255
+            result = raw_result & 255
 
-            if resultx > 255:
+            if raw_result > 255:
                 self.C = 1
 
         elif opcode == 7:
