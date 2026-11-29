@@ -15,10 +15,10 @@ class ALU8Bit:
         self.V = 0
 
         if opcode == 0:
-            sonuc = a + b
-            result = sonuc & 255
+            resultx = a + b
+            result = resultx & 255
 
-            if sonuc > 255:
+            if resultx > 255:
                 self.C = 1
 
             if ((a ^ result) & (b ^ result) & 128):
@@ -26,7 +26,7 @@ class ALU8Bit:
 
         elif opcode == 1:
             sonuc = a - b
-            result = sonuc & 255
+            result = resultx & 255
 
             if a < b:
                 self.C = 1
@@ -48,9 +48,9 @@ class ALU8Bit:
 
         elif opcode == 6:
             sonuc = a << 1
-            result = sonuc & 255
+            result = resultx & 255
 
-            if sonuc > 255:
+            if resultx > 255:
                 self.C = 1
 
         elif opcode == 7:
@@ -58,7 +58,7 @@ class ALU8Bit:
             result = a >> 1
 
         else:
-            print("Bu opcode hatali!")
+            print("This opcode is incorrect!")
             return 0
 
         if result == 0:
