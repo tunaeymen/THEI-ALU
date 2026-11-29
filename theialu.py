@@ -25,7 +25,7 @@ class ALU8Bit:
                 self.V = 1
 
         elif opcode == 1:
-            sonuc = a - b
+            raw_result = a - b
             result = raw_result & 255
 
             if a < b:
@@ -47,7 +47,7 @@ class ALU8Bit:
             result = (~a) & 255
 
         elif opcode == 6:
-            sonuc = a << 1
+            raw_result = a << 1
             result = raw_result & 255
 
             if raw_result > 255:
